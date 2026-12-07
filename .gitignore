@@ -1,0 +1,13 @@
+# API anahtarı ve kişisel ayarlar — asla yüklenmez
+anahtar.env
+*.env
+.env*
+
+# Kurulum ve çalışma dosyaları
+.venv/
+__pycache__/
+*.pyc
+ReelCut.app/
+.reelcut_cache/
+ReelCut_*/
+.DS_Store
